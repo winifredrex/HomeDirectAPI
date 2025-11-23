@@ -1,0 +1,219 @@
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/appsettings.Development.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/appsettings.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.deps.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.runtimeconfig.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.pdb
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Humanizer.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/MySqlConnector.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.CodeDom.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.csproj.AssemblyReference.cache
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.AssemblyInfoInputs.cache
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.AssemblyInfo.cs
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.csproj.CoreCompileInputs.cache
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.MvcApplicationPartsAssemblyInfo.cache
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.build.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.development.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.HomeDirectAPI.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.build.HomeDirectAPI.props
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.HomeDirectAPI.props
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.HomeDirectAPI.props
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/scopedcss/bundle/HomeDirectAPI.styles.css
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDire.B73439F4.Up2Date
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/refint/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.pdb
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.genruntimeconfig.cache
+/Users/winifredrex/Desktop/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/ref/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/appsettings.Development.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/appsettings.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.deps.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.runtimeconfig.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/HomeDirectAPI.pdb
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Humanizer.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/MySqlConnector.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Pomelo.EntityFrameworkCore.MySql.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.CodeDom.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.csproj.AssemblyReference.cache
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.GeneratedMSBuildEditorConfig.editorconfig
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.AssemblyInfoInputs.cache
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.AssemblyInfo.cs
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.csproj.CoreCompileInputs.cache
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.MvcApplicationPartsAssemblyInfo.cs
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.MvcApplicationPartsAssemblyInfo.cache
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.build.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.development.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.HomeDirectAPI.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.build.HomeDirectAPI.props
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.HomeDirectAPI.props
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.HomeDirectAPI.props
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/scopedcss/bundle/HomeDirectAPI.styles.css
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDire.B73439F4.Up2Date
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/refint/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.pdb
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/HomeDirectAPI.genruntimeconfig.cache
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/obj/Debug/net8.0/ref/HomeDirectAPI.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/winifredrex/Desktop/All files/Home-Direct/HomeDirectAPI/HomeDirectAPI/bin/Debug/net8.0/BCrypt.Net-Next.dll
